@@ -1,0 +1,39 @@
+:root { color-scheme: light; --ink: #24272b; --soft: #5c636b; --line: #dfe2e5; --link: #1f5f8b; --band: #f3f5f6; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: #fff; color: var(--ink);
+  font: 1.0625rem/1.75 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  overflow-wrap: anywhere;
+}
+:lang(ko) { word-break: keep-all; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+nav, main { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+nav { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); }
+nav a { display: inline-block; padding: .7rem 0; font-weight: 600; text-decoration: none; }
+main { padding-top: 1.75rem; padding-bottom: 4rem; }
+
+h1 { margin: 0 0 1.5rem; font-size: 1.65rem; line-height: 1.35; }
+h2 { margin: 3rem 0 1rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); font-size: 1.3rem; line-height: 1.45; }
+h3 { margin: 2.1rem 0 .6rem; font-size: 1.12rem; line-height: 1.5; }
+h2 + h3 { margin-top: 1.2rem; }
+p { margin: 0 0 .8rem; }
+.note + h1 { margin-top: 1.75rem; }
+.note { padding: .85rem 1rem; background: var(--band); border-radius: 6px; font-size: 1rem; line-height: 1.65; }
+
+/* 원문의 번호와 "- "는 글 안에 그대로 있다. 둘째 줄부터만 들여 쓴다 */
+.l1, .l2, .l3 { --hang: 1.45em; padding-left: calc(var(--at) + var(--hang)); text-indent: calc(-1 * var(--hang)); }
+.l1 { --at: 0em; }
+.l2 { --at: 1.1em; }
+.l3 { --at: 2.2em; }
+.num { --hang: 1.1em; }
+.dash { --hang: .75em; }
+
+/* 첫 쪽 */
+.game { margin: 0 0 2rem; padding: 1.25rem; background: var(--band); border-radius: 6px; }
+.game h2 { margin: 0; padding: 0; border: 0; font-size: 1.4rem; }
+.game p { margin: .15rem 0 0; color: var(--soft); }
+.docs { margin: 0 0 1.75rem; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.docs a { display: block; padding: .85rem 0; border-bottom: 1px solid var(--line); }
